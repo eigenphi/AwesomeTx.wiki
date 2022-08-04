@@ -4,7 +4,7 @@
 Please [submit the transactions as issues of this project](https://github.com/eigenphi/AwesomeTx/issues) you find awesome and want to share with the community. 
 
 ## Duration
-9 AM EDT, Aug 5 -- 9 AM EDT, Aug 12
+12 PM EDT, Aug 5 -- 12 PM EDT, Aug 12
 
 ## Our rewards
 The top 3 transactions will be decided via votes from the users.
