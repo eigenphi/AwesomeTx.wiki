@@ -1,7 +1,15 @@
 # Welcome to our first Awesome Transaction Bounty!  🎉
+## UPDATE: WINNER ANNOUNCED!! 
+A huge thank you to all participants of our Awesome Transactions Bounty program! 🙏🥳❤️
+It's been an incredible experience so far! This is the first of the series of bounties we have planned for you, so please stay tuned! 🤓
 
+The winners of the Awesome Transactions Bounty in the "Transactions Category" are as follows:
 
-Please [submit the transactions as issues of this project](https://github.com/eigenphi/AwesomeTx/issues) you find awesome and want to share with the community. 
+👉 1st - https://github.com/gryndamere (https://github.com/eigenphi/AwesomeTx/issues/11)
+
+👉 1st - https://github.com/play86 (https://github.com/eigenphi/AwesomeTx/issues/15)
+
+👉 3rd - https://github.com/htadashi (https://github.com/eigenphi/AwesomeTx/issues/18)
 
 ## Start time
 12 PM EDT, Aug 5 
